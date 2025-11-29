@@ -1,0 +1,7 @@
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\bin\Debug\ProblemSolvingInC#.exe.config
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\bin\Debug\ProblemSolvingInC#.exe
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\bin\Debug\ProblemSolvingInC#.pdb
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\obj\Debug\ProblemSolvingInC#.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\obj\Debug\ProblemSolvingInC#.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\obj\Debug\ProblemSolvingInC#.exe
+C:\Users\DELL\source\repos\ProblemSolvingInC#\ProblemSolvingInC#\obj\Debug\ProblemSolvingInC#.pdb
